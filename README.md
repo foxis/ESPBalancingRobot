@@ -5,6 +5,10 @@ Originally the robot was built using Arduino pro mini and all it could do was ba
 Thus the ESPBalancingRobot was born.
 
 
+# Articles
+
+- [Building ESP-1 balancing robot](https://itohi.com/blog/building-esp-1-balancing-robot/)
+
 # Configuration before Building
 Before building and uploading please create `wificonfig.h` file with the following contents:
 ```
